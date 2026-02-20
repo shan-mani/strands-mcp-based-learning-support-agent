@@ -1,5 +1,4 @@
 import logging
-import traceback
 from urllib.parse import urlencode
 from strands import tool
 from agents.search_agent import get_search_agent

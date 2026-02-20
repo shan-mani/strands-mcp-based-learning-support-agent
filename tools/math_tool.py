@@ -1,5 +1,4 @@
 import logging
-import traceback
 from strands import tool
 from agents.math_agent import get_math_agent
 from config import MATH_ERROR_MSG
