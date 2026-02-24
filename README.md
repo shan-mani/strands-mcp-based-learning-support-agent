@@ -51,13 +51,30 @@ Learning Support uses a supervisor agent pattern to intelligently route user que
 ## Installation
 
 1. Clone the repository
-2. Install dependencies:
+2. Create a virtual environment:
 
 ```bash
-pip install -r requirements.txt
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 ```
 
-3. Create a `.env` file with your configuration (if needed)
+3. Install dependencies:
+
+```bash
+# For development (flexible versions)
+pip install -r requirements.txt
+
+# For production/reproducible builds (locked versions)
+pip install -r requirements-lock.txt
+```
+
+4. Create a `.env` file with your configuration:
+
+```bash
+OPENAI_API_KEY=your-api-key-here
+```
+
+See [DEPENDENCIES.md](DEPENDENCIES.md) for detailed dependency management information.
 
 ## Usage
 

@@ -1,0 +1,37 @@
+# Locked versions for reproducible builds
+# Generated from requirements.txt
+# Use: pip install -r requirements-lock.txt
+
+# Core dependencies
+strands-agents==0.1.0
+strands-agents-tools==0.1.0
+python-dotenv==1.0.0
+
+# Testing dependencies
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-html==4.1.1
+
+# RAGAS and ML dependencies
+ragas==0.1.21
+datasets==2.19.0
+langchain==0.2.16
+langchain-openai==0.1.23
+langchain-core==0.2.38
+langchain-community==0.2.16
+nest-asyncio==1.6.0
+
+# OpenAI and related
+openai==1.51.0
+tiktoken==0.7.0
+
+# Data processing
+pandas==2.2.2
+numpy==1.26.4
+pyarrow==17.0.0
+
+# Additional dependencies
+pydantic==2.9.2
+pydantic-core==2.23.4
+requests==2.32.3
+tqdm==4.66.5

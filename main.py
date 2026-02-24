@@ -3,7 +3,7 @@ load_dotenv()
 
 from config import setup_logging
 from agents import get_supervisor_agent
-from utils import clean_response
+from utils import clean_response, validate_query, InvalidInputError
 
 setup_logging()
 
@@ -25,8 +25,14 @@ if __name__ == "__main__":
                 print("\nGoodbye! 👋")
                 break
 
-            response = supervisor_agent(user_input)
-            print(clean_response(str(response)))
+            # Validate input before processing
+            try:
+                validated_input = validate_query(user_input, "user input")
+                response = supervisor_agent(validated_input)
+                print(clean_response(str(response)))
+            except InvalidInputError as e:
+                print(f"\nInvalid input: {e}")
+                print("Please try asking a different question.")
             
         except KeyboardInterrupt:
             print("\n\nExecution interrupted. Exiting...")

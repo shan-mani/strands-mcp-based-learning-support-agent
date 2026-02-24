@@ -1,6 +1,10 @@
-# Centralized test configuration and fixtures
+# Centralized test configuration and fixtures for unit tests
 from unittest.mock import Mock
 import sys
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 # Mock strands module with a tool decorator that returns the function unchanged
 mock_strands = Mock()
